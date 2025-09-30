@@ -1,0 +1,131 @@
+.flex{
+    display: flex;
+}
+
+.flex-direction-row{
+    flex-direction: row;
+}
+
+.flex-direction-column{
+    flex-direction: column;
+}
+
+/*Centerize the layout*/
+.center{
+    margin-right: 70px;
+    text-align: center;
+    align-items: center;
+}
+
+body{
+    background-color: #d6bbc0;
+}
+
+.typografi{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #af42ae;
+}
+
+/*image size postion and apperence*/
+.img-size{
+    margin-left: 1px;
+    width: 215px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+/*Logo/header size*/
+h1{
+    font-size: 250%;
+}
+
+/*The welcome box*/
+.box{
+    border-radius: 20px;
+    background-color: #d0a3bf;
+    width: 100px;
+    border: 5px solid  #af42ae;
+    padding: 50px;
+    margin: 15px
+}
+
+/*Apperence of footer*/
+footer{
+    margin-left: 50px;
+    margin-top: 170px;
+    height: 250px;
+    width: 330px;
+    background-color: #d0a3bf
+}
+
+/*columns in the footer*/
+.kolumn{
+    width: 50px;
+    margin-left: 1px;
+    padding: 15px;
+    gap: 5px;
+    flex-direction: column;
+}
+
+/*the newleter input field*/
+.inputarea{
+    margin-left: 20px;
+    width: 20px;
+    margin-top: 20%;
+}
+
+
+/* The hamburger menu basic design*/
+.hamburger-menu{
+  position: fixed;
+  top: 0;
+  left: -170px;
+  width: 170px;
+  height: 100%;
+  background-color: #d0a3bf;
+  color: #af42ae;
+  transition: left 0.3s ease;
+}
+
+/*When hovering the menu comes in to frame*/
+.hamburger-menu:hover{
+  left: 0;
+}
+
+/*The hamburger icon basic design*/
+.hamburger-menu::before{
+  content: "=";
+  position: absolute;
+  top: 10px;
+  right: -40px;
+  background-color: #d0a3bf ;
+  color:#af42ae ;
+  padding: 10px;
+  border-radius: 5px 5px 5px 5px;
+  font-size: 40px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/*When hovering the hamburger icon it will rotate*/
+.hamburger-menu:hover::before{
+  transform: rotate(180deg);
+}
+
+/*The links in the menu basic design*/
+.hamburger-menu a{
+  display: block;
+  color:#af42ae ;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 18px;
+  transition: color 0.2s;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/*When hovering the links in menu will scale*/
+a:hover{
+    transform: scale(1.2);
+}
+
+
